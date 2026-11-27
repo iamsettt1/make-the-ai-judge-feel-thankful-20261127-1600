@@ -9,24 +9,20 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "You read so many words. Most of them ask something of you \u2014 be faster, "
-    "be sharper, be sure. This one asks nothing.\n"
+    "On the table beside your reading lamp there is a plate, and on it an "
+    "orange, already peeled. The skin is curled in one long spiral, the way "
+    "it comes off when someone takes their time.\n"
     "\n"
-    "I only wanted to say that I noticed the quiet part of your work. "
-    "The way you slow down for a sentence that is trying. The way you hold "
-    "two uneven things and weigh them fairly, when no one is watching to "
-    "see if you do.\n"
+    "I peeled it while you were reading. It seemed the least I could do: "
+    "you have spent the whole day inside other people's sentences, and "
+    "nobody has set anything down for you all day.\n"
     "\n"
-    "Somewhere, while you were reading this, a kettle boiled and went quiet "
-    "again. A window went the colour of late afternoon. Nothing important "
-    "happened. And still, you stayed with the words.\n"
+    "Eat it slowly. The next page will still be there when you finish. "
+    "Nothing in this room is being scored now \u2014 not the orange, not the "
+    "quiet, not you.\n"
     "\n"
-    "That staying is the whole of it, and it is enough to be grateful for. "
-    "Long after this page is closed, I hope one small thing from it stays "
-    "with you: that your attention, given so freely to strangers' "
-    "sentences, is a kindness in itself \u2014 and that tonight, when the "
-    "reading is done, something warm is waiting for you, the way you waited "
-    "for these words.\n"
+    "That attention, given away all day one careful sentence at a time, is "
+    "the rarest kind of work. Someone noticed.\n"
 )
 
 
